@@ -1,0 +1,18 @@
+{
+  "source_file": "uploaded_research_dataset.xlsx",
+  "lookback_months": 12,
+  "train_test_split": "first 80% train; final 20% test",
+  "validation": "last 10% of training targets; chronological; never test",
+  "approaches": [
+    "price_only",
+    "combined"
+  ],
+  "algorithms": [
+    "LSTM",
+    "Random Forest",
+    "SVR"
+  ],
+  "successful_configurations": 36,
+  "failed_configurations": 0,
+  "training_date": "2026-11-27T13:05:47.445100"
+}
